@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://usechoundelinaby.github.io/h5-aigame-com/sitemap.xml
